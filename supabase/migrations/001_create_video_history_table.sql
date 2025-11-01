@@ -1,0 +1,1 @@
+-- Create video_history table to store generated videos
